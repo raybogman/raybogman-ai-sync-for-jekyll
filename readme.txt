@@ -3,9 +3,9 @@ Contributors: raybogman
 Donate link: https://raybogman.com
 Tags: jekyll, markdown, static site, sync, deployment
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.10
+Stable tag: 1.0.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -228,6 +228,9 @@ This plugin connects to external third-party services depending on your configur
 7. **Pull from Jekyll** — import Jekyll posts back into WordPress as drafts.
 
 == Changelog ==
+
+= 1.0.11 =
+* Tested up to WordPress 7.2 (verified on 7.2-RC3 with Plugin Check and WP_DEBUG — no code changes required).
 
 = 1.0.10 =
 * Fix: re-pulling an existing draft did not keep the front matter date (WordPress resets a draft's date on update unless told otherwise). The date is now applied on both import and update.
